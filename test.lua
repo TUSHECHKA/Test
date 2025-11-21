@@ -1,1 +1,2 @@
-print(1)
+local a = print(1)
+a
